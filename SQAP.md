@@ -2,7 +2,7 @@ This section contains all the documents related to the Software Quality Plan tea
 
 | Assistant  | Role  |  
 |---|---|
-| Amer Alihodzic   | Quality Manager |
+| Amer Alihodzic   | QA Manager |
 
 [Document](https://github.com/teamoutofbounds/joint-project/tree/SQAP-doc/documentation/SQAP/index.md)\
 [Guides](https://github.com/teamoutofbounds/joint-project/tree/SQAP-doc/documentation/guides/Git-branch-checkout-guide.md)\
