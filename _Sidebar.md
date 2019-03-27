@@ -1,1 +1,1 @@
-### Sprint Planning Meeting log
+### Daily Meeting Log
