@@ -22,7 +22,7 @@ The following list, contains the different sections that TeamOutOfBounds is deve
 ## [1. SQAP Document](https://github.com/teamoutofbounds/joint-project/tree/SQAP-doc/documentation/SQAP/index.md) 
 The section 1 contains the Software Quality Assurance Plan that the team is following.
 
-## [2. Guides](https://github.com/teamoutofbounds/joint-project/tree/SQAP-doc/documentation/guides/Git-branch-checkout-guide.md)
+## [2. Guides](https://github.com/teamoutofbounds/joint-project/blob/SQAP-doc/documentation/guides/index.md)
 The section 2 contains the different guides that members of the team has shared in order to contribute to the knowledge of the team
   
 ## [3. Procedures](https://github.com/teamoutofbounds/joint-project/tree/SQAP-doc/documentation/procedures/Branching-guidelines.md)
