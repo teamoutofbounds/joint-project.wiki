@@ -19,13 +19,13 @@ Additionally, the General Purpose Team which is also working in the SQAP consist
 | Raül Roca |
 
 The following list, contains the different sections that TeamOutOfBounds is developing as a part of the Quality Management of the project. By following the links, you will be redirected to the particular sections.
-## [1. SQAP Document](https://github.com/teamoutofbounds/joint-project/tree/SQAP-doc/documentation/SQAP/index.md) 
+## [1. SQAP Document](https://github.com/teamoutofbounds/joint-project/tree/master/documentation/SQAP/index.md) 
 The section 1 contains the Software Quality Assurance Plan that the team is following.
 
-## [2. Guides](https://github.com/teamoutofbounds/joint-project/blob/SQAP-doc/documentation/guides/index.md)
+## [2. Guides](https://github.com/teamoutofbounds/joint-project/blob/master/documentation/guides/index.md)
 The section 2 contains the different guides that members of the team has shared in order to contribute to the knowledge of the team
   
-## [3. Procedures](https://github.com/teamoutofbounds/joint-project/tree/SQAP-doc/documentation/procedures/Branching-guidelines.md)
+## [3. Procedures](https://github.com/teamoutofbounds/joint-project/tree/master/documentation/procedures/Branching-guidelines.md)
 The section 3 contains the different procedures that the team carries out and has standarized.
 
 ## Software Quality Meetings
