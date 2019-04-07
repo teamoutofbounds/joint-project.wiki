@@ -3,20 +3,20 @@ This section contains all the documents related to the Software Quality Plan tea
 
 The Quality Team is consists of: 
 
-| Assistant  | Role  |  
+| Name  | Role  |  
 |---|---|
 | Amer Alihodzic   | QA Manager |
 | Mirsad   | QA Engineer |
 
 Additionally, the General Purpose Team which is also working in the SQAP consists of:
 
-| Assistant  |
-|---|
-| Daniel Bellet |
-| Marc Masip |
-| Toni Pacheco |
-| Joan Palau |
-| Raül Roca |
+| Name  | Role |
+|---|---|
+| Daniel Bellet | QA Engineer |
+| Marc Masip | QA Engineer |
+| Toni Pacheco | QA Engineer |
+| Joan Palau | QA Engineer |
+| Raül Roca | QA Engineer |
 
 The following list, contains the different sections that TeamOutOfBounds is developing as a part of the Quality Management of the project. By following the links, you will be redirected to the particular sections.
 ## [1. SQAP Document](https://github.com/teamoutofbounds/joint-project/tree/master/documentation/SQAP/index.md) 
