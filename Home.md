@@ -7,9 +7,9 @@
 
 -[ DM 01/04/2019](/teamoutofbounds/joint-project/wiki/DM-01-04-2019)
 
--[ DM 01 05 2019](/teamoutofbounds/joint-project/wiki/DM-05-04-2019)
+-[ DM 05/04/2019](/teamoutofbounds/joint-project/wiki/DM-05-04-2019)
 
--[ DM 08 04 2019](/teamoutofbounds/joint-project/wiki/DM-08-04-2019)
+-[ DM 08/04/2019](/teamoutofbounds/joint-project/wiki/DM-08-04-2019)
 
 ## Sprint Planning
 
