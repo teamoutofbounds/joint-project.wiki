@@ -15,6 +15,8 @@
 
 -[ SP 20/03/2019](/teamoutofbounds/joint-project/wiki/SP-20-03-2019)
 
+-[ SP 12/04/2019](/teamoutofbounds/joint-project/wiki/SP-12-04-2019)
+
 ## Sprint retrospective
 
 -[ SRT 20/03/2019](https://github.com/teamoutofbounds/joint-project/wiki/SRT-10-04-2019)
